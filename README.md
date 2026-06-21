@@ -1,4 +1,3 @@
-```markdown
 # ViquinhoAI Chat
 
 ViquinhoAI is an intelligent conversational chatbot designed to provide fast, accurate, and helpful responses across a wide range of topics. Powered by advanced AI technology, ViquinhoAI is your go-to assistant for answering questions, brainstorming ideas, writing, coding help, and much more.
